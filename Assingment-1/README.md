@@ -1,0 +1,1 @@
+This project performs data cleaning and visualization on Netflix dataset using Python.
